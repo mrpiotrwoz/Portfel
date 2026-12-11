@@ -712,19 +712,19 @@
  "newsUpdatedAt": "2026-11-20T08:49:51Z",
  "prices": {
   "AAPL.US": {
-   "price": 341.67,
+   "price": 338.65,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 341.43,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "AMD.US": {
-   "price": 424.03,
+   "price": 420.28,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 407.45,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "ASB.PL": {
@@ -736,11 +736,11 @@
    "source": "biznesradar"
   },
   "ASTS.US": {
-   "price": 24.02,
+   "price": 23.91,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 24.93,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "BFT.PL": {
@@ -752,11 +752,11 @@
    "source": "biznesradar"
   },
   "CMPS.US": {
-   "price": 8.42,
+   "price": 8.45,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 8.27,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "CRI.PL": {
@@ -776,11 +776,11 @@
    "source": "biznesradar"
   },
   "CYBN.US": {
-   "price": 7.77,
+   "price": 7.86,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 7.7,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "DFTX.US": {
@@ -788,71 +788,71 @@
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 30.05,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "FIX.US": {
-   "price": 1100.05,
+   "price": 1098.47,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 1078.59,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "GHRS.US": {
-   "price": 18.03,
+   "price": 17.93,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 17.95,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "JOBY.US": {
-   "price": 3.63,
+   "price": 3.67,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 3.51,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "LUNR.US": {
-   "price": 9.38,
+   "price": 9.41,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 9.87,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "MU.US": {
-   "price": 762.78,
+   "price": 756.75,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 709.77,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "OKLO.US": {
-   "price": 18.43,
+   "price": 18.13,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 18.4,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "PWR.US": {
-   "price": 606.97,
+   "price": 596.07,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 598.57,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "RKLB.US": {
-   "price": 55.95,
+   "price": 55.84,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 56.67,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "S2B.PL": {
@@ -872,36 +872,36 @@
    "source": "biznesradar"
   },
   "TMDX.US": {
-   "price": 91.82,
+   "price": 90.25,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 85.75,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "VLTO.US": {
-   "price": 116.63,
+   "price": 115.61,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 115.52,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   },
   "HELP.US": {
-   "price": 7.77,
+   "price": 7.86,
    "currency": "USD",
    "date": "2026-12-11",
    "prevClose": 7.7,
-   "final": false,
+   "final": true,
    "source": "cnbc"
   }
  },
- "updatedAt": "2026-12-11T17:56:03.722Z",
+ "updatedAt": "2026-12-11T22:43:53.777Z",
  "bench": {
   "spx": {
-   "value": 7108.06,
+   "value": 7066.17,
    "date": "2026-12-11",
-   "final": false
+   "final": true
   },
   "wig": {
    "value": 152305.09,
