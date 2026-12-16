@@ -205,9 +205,9 @@
   }
  ],
  "fx": {
-  "USD": 4.1515,
-  "EUR": 4.4595,
-  "GBP": 5.3315
+  "USD": 4.167,
+  "EUR": 4.4677,
+  "GBP": 5.3263
  },
  "items": {
   "AAPL.US": {
@@ -712,203 +712,203 @@
  "newsUpdatedAt": "2026-11-20T08:49:51Z",
  "prices": {
   "AAPL.US": {
-   "price": 327.68,
+   "price": 324.87,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 332.67,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 327.68,
+   "final": false,
    "source": "cnbc"
   },
   "AMD.US": {
-   "price": 415.79,
+   "price": 439.55,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 408.5,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 415.79,
+   "final": false,
    "source": "cnbc"
   },
   "ASB.PL": {
-   "price": 154.2,
+   "price": 156.8,
    "currency": "PLN",
-   "date": "2026-12-15",
-   "prevClose": 148.8,
+   "date": "2026-12-16",
+   "prevClose": 154.2,
    "final": true,
    "source": "biznesradar"
   },
   "ASTS.US": {
-   "price": 22.98,
+   "price": 22.33,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 23.43,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 22.98,
+   "final": false,
    "source": "cnbc"
   },
   "BFT.PL": {
-   "price": 6735,
+   "price": 6800,
    "currency": "PLN",
-   "date": "2026-12-15",
-   "prevClose": 6440,
+   "date": "2026-12-16",
+   "prevClose": 6735,
    "final": true,
    "source": "biznesradar"
   },
   "CMPS.US": {
-   "price": 9.32,
+   "price": 9.59,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 8.99,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 9.32,
+   "final": false,
    "source": "cnbc"
   },
   "CRI.PL": {
-   "price": 699,
+   "price": 709,
    "currency": "PLN",
-   "date": "2026-12-15",
-   "prevClose": 691,
+   "date": "2026-12-16",
+   "prevClose": 699,
    "final": true,
    "source": "biznesradar"
   },
   "CRQ.PL": {
    "price": 187.8,
    "currency": "PLN",
-   "date": "2026-12-15",
-   "prevClose": 177,
+   "date": "2026-12-16",
+   "prevClose": 187.8,
    "final": true,
    "source": "biznesradar"
   },
   "CYBN.US": {
    "price": 8.12,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 8.03,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 8.12,
+   "final": false,
    "source": "cnbc"
   },
   "DFTX.US": {
-   "price": 33.04,
+   "price": 34.25,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 31.49,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 33.04,
+   "final": false,
    "source": "cnbc"
   },
   "FIX.US": {
-   "price": 1104.16,
+   "price": 1128.16,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 1091.75,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 1104.16,
+   "final": false,
    "source": "cnbc"
   },
   "GHRS.US": {
-   "price": 18.2,
+   "price": 18.91,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 18.18,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 18.2,
+   "final": false,
    "source": "cnbc"
   },
   "JOBY.US": {
-   "price": 3.39,
+   "price": 3.28,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 3.65,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 3.39,
+   "final": false,
    "source": "cnbc"
   },
   "LUNR.US": {
-   "price": 8.71,
+   "price": 8.31,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 9.07,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 8.71,
+   "final": false,
    "source": "cnbc"
   },
   "MU.US": {
-   "price": 743.26,
+   "price": 784.87,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 739.65,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 743.26,
+   "final": false,
    "source": "cnbc"
   },
   "OKLO.US": {
-   "price": 18.23,
+   "price": 18.01,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 18.41,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 18.23,
+   "final": false,
    "source": "cnbc"
   },
   "PWR.US": {
-   "price": 581.31,
+   "price": 592.87,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 589.16,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 581.31,
+   "final": false,
    "source": "cnbc"
   },
   "RKLB.US": {
-   "price": 57.02,
+   "price": 51.82,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 56.92,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 57.02,
+   "final": false,
    "source": "cnbc"
   },
   "S2B.PL": {
-   "price": 53,
+   "price": 52.58,
    "currency": "PLN",
-   "date": "2026-12-15",
-   "prevClose": 51.9,
+   "date": "2026-12-16",
+   "prevClose": 53,
    "final": true,
    "source": "biznesradar"
   },
   "SNT.PL": {
    "price": 326.4,
    "currency": "PLN",
-   "date": "2026-12-15",
-   "prevClose": 313,
+   "date": "2026-12-16",
+   "prevClose": 326.4,
    "final": true,
    "source": "biznesradar"
   },
   "TMDX.US": {
-   "price": 93.89,
+   "price": 89.53,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 95.12,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 93.89,
+   "final": false,
    "source": "cnbc"
   },
   "VLTO.US": {
-   "price": 113.61,
+   "price": 114.82,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 116.52,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 113.61,
+   "final": false,
    "source": "cnbc"
   },
   "HELP.US": {
    "price": 8.12,
    "currency": "USD",
-   "date": "2026-12-15",
-   "prevClose": 8.03,
-   "final": true,
+   "date": "2026-12-16",
+   "prevClose": 8.12,
+   "final": false,
    "source": "cnbc"
   }
  },
- "updatedAt": "2026-12-15T22:52:21.173Z",
+ "updatedAt": "2026-12-16T17:07:41.668Z",
  "bench": {
   "spx": {
-   "value": 6893.46,
-   "date": "2026-12-15",
-   "final": true
+   "value": 6937.61,
+   "date": "2026-12-16",
+   "final": false
   },
   "wig": {
-   "value": 152755.19,
-   "date": "2026-12-15",
+   "value": 150593.48,
+   "date": "2026-12-16",
    "final": true
   }
  },
- "fxDate": "2026-12-15",
+ "fxDate": "2026-12-16",
  "source": "github-actions"
 }
