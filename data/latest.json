@@ -715,7 +715,7 @@
    "price": 342.43,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 341.54,
+   "prevClose": 342.43,
    "final": true,
    "source": "cnbc"
   },
@@ -723,7 +723,7 @@
    "price": 487.62,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 475.64,
+   "prevClose": 487.62,
    "final": true,
    "source": "cnbc"
   },
@@ -739,7 +739,7 @@
    "price": 28.56,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 30.12,
+   "prevClose": 28.56,
    "final": true,
    "source": "cnbc"
   },
@@ -755,7 +755,7 @@
    "price": 11.18,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 11.17,
+   "prevClose": 11.18,
    "final": true,
    "source": "cnbc"
   },
@@ -787,7 +787,7 @@
    "price": 35.25,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 33.85,
+   "prevClose": 35.25,
    "final": true,
    "source": "cnbc"
   },
@@ -795,7 +795,7 @@
    "price": 1207.88,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 1173.11,
+   "prevClose": 1207.88,
    "final": true,
    "source": "cnbc"
   },
@@ -803,7 +803,7 @@
    "price": 18.61,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 18.59,
+   "prevClose": 18.61,
    "final": true,
    "source": "cnbc"
   },
@@ -811,7 +811,7 @@
    "price": 3.62,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 3.57,
+   "prevClose": 3.62,
    "final": true,
    "source": "cnbc"
   },
@@ -819,7 +819,7 @@
    "price": 10.11,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 10.19,
+   "prevClose": 10.11,
    "final": true,
    "source": "cnbc"
   },
@@ -827,7 +827,7 @@
    "price": 771.03,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 773.92,
+   "prevClose": 771.03,
    "final": true,
    "source": "cnbc"
   },
@@ -835,7 +835,7 @@
    "price": 20.48,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 20.39,
+   "prevClose": 20.48,
    "final": true,
    "source": "cnbc"
   },
@@ -843,7 +843,7 @@
    "price": 664.85,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 657.25,
+   "prevClose": 664.85,
    "final": true,
    "source": "cnbc"
   },
@@ -851,7 +851,7 @@
    "price": 57.4,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 56.24,
+   "prevClose": 57.4,
    "final": true,
    "source": "cnbc"
   },
@@ -875,7 +875,7 @@
    "price": 98.64,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 96.42,
+   "prevClose": 98.64,
    "final": true,
    "source": "cnbc"
   },
@@ -883,7 +883,7 @@
    "price": 116.32,
    "currency": "USD",
    "date": "2026-12-23",
-   "prevClose": 115.93,
+   "prevClose": 116.32,
    "final": true,
    "source": "cnbc"
   },
@@ -896,7 +896,7 @@
    "source": "cnbc"
   }
  },
- "updatedAt": "2026-12-23T21:26:12.440Z",
+ "updatedAt": "2026-12-24T01:53:56.228Z",
  "bench": {
   "spx": {
    "value": 7378.44,
